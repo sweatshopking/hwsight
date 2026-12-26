@@ -174,6 +174,11 @@ have been reviewed by a native speaker.
 
 [Rust](https://www.rust-lang.org/) and [Slint](https://slint.dev/).
 
+## Support
+
+hwsight is free, and always will be. If you'd like to say thanks anyway, you can
+[buy me a coffee](https://buymeacoffee.com/sweatshopking).
+
 ## Licence
 
 [GPL-3.0-or-later](LICENSE)
