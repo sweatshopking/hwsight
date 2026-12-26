@@ -10,6 +10,8 @@ know you had, explains why they happen, and shows you the fix for *your* distro.
 > **Status: released.** [hwsight 0.1.0](https://github.com/sweatshopking/hwsight/releases/latest)
 > is out, with packages for x86_64 and arm64. See "Install" below.
 
+Free, always. If you'd like to say thanks, you can [buy me a coffee](https://buymeacoffee.com/sweatshopking).
+
 ## Install
 
 Download the file for your system from the
@@ -173,11 +175,6 @@ have been reviewed by a native speaker.
 ## Built with
 
 [Rust](https://www.rust-lang.org/) and [Slint](https://slint.dev/).
-
-## Support
-
-hwsight is free, and always will be. If you'd like to say thanks anyway, you can
-[buy me a coffee](https://buymeacoffee.com/sweatshopking).
 
 ## Licence
 
